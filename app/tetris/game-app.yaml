@@ -16,7 +16,7 @@ spec:
         app: game-app
     spec:
       containers:
-      - image: bsord/tetris:latest
+      - image: pengbai/docker-supermario
         name: "2048"
         resources: {}
 status: {}
