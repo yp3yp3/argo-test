@@ -1,12 +1,12 @@
 apiVersion: argoproj.io/v1alpha1
 kind: Application
 metadata:
-  name: game-app
+  name: tetris
 spec:
   project: default
   source:
     repoURL: https://github.com/yp3yp3/argo-test
-    path: .
+    path: tetris/.
     targetRevision: HEAD
   destination:
     server: https://kubernetes.default.svc
