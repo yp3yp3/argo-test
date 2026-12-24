@@ -16,7 +16,7 @@ spec:
         app: game-app
     spec:
       containers:
-      - image: kubespheredev/2048:latest
+      - image: bsord/tetris:latest
         name: "2048"
         resources: {}
 status: {}
