@@ -16,7 +16,7 @@ spec:
         app: game-app
     spec:
       containers:
-      - image: pengbai/docker-supermario
+      - image: uzyexe/pacman
         name: "2048"
         resources: {}
 status: {}
