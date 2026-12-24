@@ -3,14 +3,13 @@ kind: Ingress
 metadata:
   name: game-2048-ingress
   namespace: default
-
 spec:
   ingressClassName: nginx
   rules:
-    - http:
+    - host: 2048.63.190.4.237.nip.io
+      http:
         paths:
           - path: /
-            host: 2048.63.190.4.237.nip.io
             pathType: ImplementationSpecific
             backend:
               service:
