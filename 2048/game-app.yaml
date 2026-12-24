@@ -2,18 +2,18 @@ apiVersion: apps/v1
 kind: Deployment
 metadata:
   labels:
-    app: game-app
-  name: game-app
+    app: game-2048
+  name: game-2048
 spec:
   replicas: 2
   selector:
     matchLabels:
-      app: game-app
+      app: game-2048
   strategy: {}
   template:
     metadata:
       labels:
-        app: game-app
+        app: game-2048
     spec:
       containers:
       - image: kubespheredev/2048:latest
